@@ -2,7 +2,7 @@
 
 Students, daily attendance marking, monthly reports and CSV export — built for a class, institute or small office.
 
-**Live demo:** TODO: add Vercel URL after deploying.
+**Live demo:** https://attendance-dashboard-livid.vercel.app
 
 ## Features
 
